@@ -2,10 +2,14 @@ const questions = [
   {
     question: "What is Tailwind CSS?",
     answers: [
-      { text: "JavaScript framework", correct: false },
-      { text: "Utility-first CSS framework", correct: true },
-      { text: "CSS preprocessor", correct: false },
-      { text: "UI design tool", correct: false }
+      // { text: "JavaScript framework", correct: false },
+      // { text: "Utility-first CSS framework", correct: true },
+      // { text: "CSS preprocessor", correct: false },
+      // { text: "UI design tool", correct: false },
+
+      { text: "true", correct: true },
+      { text: "false", correct: false },
+
     ]
   },
   {
